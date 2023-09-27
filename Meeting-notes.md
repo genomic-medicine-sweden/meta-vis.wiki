@@ -28,12 +28,18 @@
 - Gather feedback on features
 - Set up a developers group who meet regularly
 - Roadmap for MVP and future releases
-- Development similar to sc2reporter. Split frontend/backend
+- Development similar to sc2reporter. Split frontend/backend. Tech-stack examples (not decided upon):
   - Backend in mongo
-  - frontend in React
+  - Frontend in React
 
-### MVP features
+### MVP features - Initial thoughts
 - Output from nf-core/Taxprofiler
-- Collect sample data in local mongoDB
+- Collect sample data in local database (mongo?)
 - Interactive Krona plot
 - Only visualisation, no calculations
+
+### Follow-up actions
+- Stockholm creates a initial feature list based on their clinical micro needs
+- Share with all other nodes as a starting point for local needs
+- All nodes try to append/feedback to the feature wish list
+- Reconvene in a new meeting in a few weeks to share results
