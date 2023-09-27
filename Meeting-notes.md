@@ -2,6 +2,13 @@
 
 ## 2023-09-29 Upstart meeting
 
+### Participants
+**Stockholm:** Anders Lind, Tanja Normark, Samuel Lampa, Sofia Stamouli, Lili Li  
+**Gothenburg:** Isak Sylvin  
+**Lund:** Jonas Björkman  
+**Uppsala:** Claes Ladenvall, Tomas Cumlin  
+**Umeå:** William Rosenbaum  
+
 ### Todays meeting
 1. Describe the project 
 2. Establish network of stakeholders
