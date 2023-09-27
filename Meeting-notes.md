@@ -1,0 +1,33 @@
+# Meeting notes for the meta-vis project
+
+## 2023-09-29 Upstart meeting
+
+### Todays meeting
+1. Describe the project 
+2. Establish network of stakeholders
+3. Set up a working model for the project
+4. Feedback on MVP
+
+### Introduction
+- Part of the PLP Pandemic capabilities call (RePLP-1)
+- Work package 3 - Metagenomics
+>Visualisation of metagenomics analysis results:  
+>An interactive visualisation tool will be built utilising the technical frameworks from the SC2Reporter. This tool will help guiding decision making by visualising sample composition and key QC metrics. To further increase the utility, a backend will be established where sample information can be stored for data aggregation and cohort level analyses. This will help understanding trends in the data both over time but also between samples in a given series. Apart from being valuable as a tool for epidemiological trending, such a visualiser will also find use in clinical microbiology for viewing metagenomics data from patients. Besides microbial composition, we aim to add qc metrics, diversity scores, flagging of known pathogens, resistome makeup and trending tools to help compare a given sample to known healthy samples.
+
+### Stakeholders
+- Gothenburg and Stockholm initial drivers. 
+- Any other party who are either wants to actively contribute to the project and/or are interested in the final product
+
+### Project model
+- Gather feedback on features
+- Set up a developers group who meet regularly
+- Roadmap for MVP and future releases
+- Development similar to sc2reporter. Split frontend/backend
+  - Backend in mongo
+  - frontend in React
+
+### MVP features
+- Output from nf-core/Taxprofiler
+- Collect sample data in local mongoDB
+- Interactive Krona plot
+- Only visualisation, no calculations
