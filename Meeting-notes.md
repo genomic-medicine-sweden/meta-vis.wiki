@@ -4,10 +4,9 @@
 
 ### Participants
 **Stockholm:** Anders Lind, Tanja Normark, Samuel Lampa, Sofia Stamouli, Lili Li  
-**Gothenburg:** Isak Sylvin  
+**Gothenburg:** Isak Sylvin, Aisha  
 **Lund:** Jonas Björkman  
 **Uppsala:** Claes Ladenvall, Tomas Cumlin  
-**Umeå:** William Rosenbaum  
 
 ### Todays meeting
 1. Describe the project 
