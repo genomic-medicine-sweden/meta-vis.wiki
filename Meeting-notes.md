@@ -1,30 +1,28 @@
-# Meeting notes for the meta-vis project
+# 2023-09-29 Upstart meeting
 
-## 2023-09-29 Upstart meeting
-
-### Participants
+## Participants
 **Stockholm:** Anders Lind, Tanja Normark, Samuel Lampa, Sofia Stamouli, Lili Li  
 **Gothenburg:** Isak Sylvin, Aisha  
 **Lund:** Jonas Björkman  
 **Uppsala:** Claes Ladenvall, Tomas Cumlin  
 
-### Todays meeting
+## Todays meeting
 1. Describe the project 
 2. Establish network of stakeholders
 3. Set up a working model for the project
 4. Feedback on MVP
 
-### Introduction
+## Introduction
 - Part of the PLP Pandemic capabilities call (RePLP-1)
 - Work package 3 - Metagenomics
 >Visualisation of metagenomics analysis results:  
 >An interactive visualisation tool will be built utilising the technical frameworks from the SC2Reporter. This tool will help guiding decision making by visualising sample composition and key QC metrics. To further increase the utility, a backend will be established where sample information can be stored for data aggregation and cohort level analyses. This will help understanding trends in the data both over time but also between samples in a given series. Apart from being valuable as a tool for epidemiological trending, such a visualiser will also find use in clinical microbiology for viewing metagenomics data from patients. Besides microbial composition, we aim to add qc metrics, diversity scores, flagging of known pathogens, resistome makeup and trending tools to help compare a given sample to known healthy samples.
 
-### Stakeholders
+## Stakeholders
 - Gothenburg and Stockholm initial drivers. 
 - Any other party who are either wants to actively contribute to the project and/or are interested in the final product
 
-### Project model
+## Project model
 - Gather feedback on features
 - Set up a developers group who meet regularly
 - Roadmap for MVP and future releases
@@ -32,13 +30,13 @@
   - Backend in mongo
   - Frontend in React
 
-### MVP features - Initial thoughts
+## MVP features - Initial thoughts
 - Output from nf-core/Taxprofiler
 - Collect sample data in local database (mongo?)
 - Interactive Krona plot
 - Only visualisation, no calculations
 
-### Follow-up actions
+## Follow-up actions
 - Stockholm creates a initial feature list based on their clinical micro needs
 - Share with all other nodes as a starting point for local needs
 - All nodes try to append/feedback to the feature wish list
