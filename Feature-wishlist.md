@@ -18,12 +18,22 @@ This list were to be divided into initial, intermediate and long-term needs to t
   - Reads assigned to Homo sapiens, fungi, archaea, bacteria and virus respectively. 
  
 - 2: visualisation of classification results
-  - Krona plot
+  - Individual Krona plot for each classifier.
+  - Pretty table of number reads per hit of different classifiers based on the Taxpasta outputs. 
 
+- 3: Validation
+  - Run post-processing in a separate repository to validate the interesting species. 
+     - KrakenTools used to extract reads from Kraken2 report. Custom scripts will be needed to extract reads from other classifiers reports. 
+     - Run BLASTA separately for the species you are interested.
+     - Mapping: Map the extracted reads against the target genome and human genome.
+     - Visualisation of mapping results, could consult **Scout** group. 
 
 ### Intermediate
 > Features which can wait until follow-up releases
-- Combine Krona (display for Kraken2, Centrifuge, Kaiju and MALT so far) and custom scripts
+- Krona plot for each sample across different classifiers. 
+- Flag known pathogens and contaminants. Supply a list of pathogens and contaminants.
 
 ### Longterm
 > Features which would be nice/interesting to explore long-term
+- Compare same organisms across samples, which could be done by Taxpasta in the near future, displayed as a table?
+
