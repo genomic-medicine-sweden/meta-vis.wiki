@@ -30,9 +30,10 @@ This list were to be divided into initial, intermediate and long-term needs to t
 
 - 4: Metadata
   - A table including sample information, sample source, batch, tickets number, priority, accreditation, library prep, CT values, wet-lab methods, Taxprofiler version, software versions. 
-  - Short description, a few sentences, of the taxprofiler pipeline analysis used to produce the results. 
-
-
+  - Short description, a few sentences, of the taxprofiler pipeline analysis used to produce the results.
+  - Summary table of the tickets, sample information, key QC metric, pass or fail (?) and the number of reads assigned to viruses? 
+  - Ability to download accreditation report. 
+  
 ### Intermediate
 > Features which can wait until follow-up releases
 - Krona plot for each sample across different classifiers. 
