@@ -43,3 +43,7 @@ This list were to be divided into initial, intermediate and long-term needs to t
 > Features which would be nice/interesting to explore long-term
 - Compare same organisms across samples, which could be done by Taxpasta in the near future, displayed as a table?
 - Visualisation of mapping results by IGV, could consult **Scout** group. 
+- Request and link to different analyses by other pipelines for a sample:
+  - Resistance analysis?
+  - Species specific typing analysis?
+  - Extend metagenomics analysis: mag, funscan etc.
