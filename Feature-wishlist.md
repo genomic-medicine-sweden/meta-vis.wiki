@@ -22,11 +22,16 @@ This list were to be divided into initial, intermediate and long-term needs to t
   - Pretty table of number reads per hit of different classifiers based on the Taxpasta outputs. 
 
 - 3: Validation
-  - Run post-processing in a separate repository to validate the interesting species. 
-     - KrakenTools used to extract reads from Kraken2 report. Custom scripts will be needed to extract reads from other classifiers reports. 
-     - Run BLASTA separately for the species you are interested.
+  - Click button to run post-processing in a separate repository to validate the interesting species. 
+     - KrakenTools used to extract reads from Kraken2 report. Customer scripts will be needed to extract reads from other classifiers reports. 
+     - Run BLAST separately for the species you are interested.
      - Mapping: Map the extracted reads against the target genome and human genome.
-     - Visualisation of mapping results, could consult **Scout** group. 
+  - Coverage plot of mapping results.
+
+- 4: Metadata
+  - A table including sample information, sample source, batch, tickets number, priority, accreditation, library prep, CT values, wet-lab methods, Taxprofiler version, software versions. 
+  - Short description, a few sentences, of the taxprofiler pipeline analysis used to produce the results. 
+
 
 ### Intermediate
 > Features which can wait until follow-up releases
@@ -36,4 +41,4 @@ This list were to be divided into initial, intermediate and long-term needs to t
 ### Longterm
 > Features which would be nice/interesting to explore long-term
 - Compare same organisms across samples, which could be done by Taxpasta in the near future, displayed as a table?
-
+- Visualisation of mapping results by IGV, could consult **Scout** group. 
