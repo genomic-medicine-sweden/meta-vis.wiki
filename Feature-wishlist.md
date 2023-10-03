@@ -20,9 +20,6 @@ This list were to be divided into initial, intermediate and long-term needs to t
 - 2: visualisation of classification results
   - Individual Krona plot for each classifier.
   - Pretty table of number reads per hit of different classifiers based on the Taxpasta outputs. 
-  - Barplot as an overview comparisons of taxonomic profilers
-    - Stacked normalised bar plot to compare taxonomic profile on a high level ((P)hylum/(C)lass) between classifiers for a sample.
-    - stacked normalised bar plot to compare taxonomic profile on a high level ((P)hylum/(C)lass) between samples for a classifier.
 
 - 3: Validation
   - Click button to run post-processing in a separate repository to validate the interesting species. 
@@ -41,7 +38,9 @@ This list were to be divided into initial, intermediate and long-term needs to t
 - Krona plot for each sample across different classifiers. 
 - Flag known pathogens and contaminants. Supply a list of pathogens and contaminants.
 - Ability to download accreditation report. 
-
+- Barplot as an overview comparisons of taxonomic profilers
+  - Stacked normalised bar plot to compare taxonomic profile on a high level ((P)hylum/(C)lass) between classifiers for a sample.
+  - stacked normalised bar plot to compare taxonomic profile on a high level ((P)hylum/(C)lass) between samples for a classifier.
 ### Longterm
 > Features which would be nice/interesting to explore long-term
 - Compare same organisms across samples, which could be done by Taxpasta in the near future, displayed as a table?
