@@ -1,3 +1,31 @@
+## 2023-10-18 Follow-up wish-list
+
+## Participants
+**Stockholm:**  
+**Gothenburg:**   
+**Lund:**  
+**Uppsala:**  
+**Linköping:**  
+**Örebro:**  
+**Umeå:**
+
+## Agenda
+1. Round of feedback from each nodes.
+2. Establish developers group.
+3. Establish the work method for the dev-group. Meeting structure etc.
+4. Set up first work-meeting for architecture and design.
+
+## Project management
+- Coordination by developer-meetings (more often) and stake-holder alignments (less often)
+- Code contribution via code-review
+- Information and feedback from non developers via stake-holder meetings.
+
+## Expectation of developers
+1. Active contribution with code
+2. Have resources to spend time on project
+3. Be available for developer-meetings
+ 
+
 # 2023-09-29 Upstart meeting
 
 ## Participants
