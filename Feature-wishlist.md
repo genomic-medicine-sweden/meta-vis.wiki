@@ -8,14 +8,16 @@ This list were to be divided into initial, intermediate and long-term needs to t
 ### Initial
 > Features an MVP should have
 - 1: QC: 
-  - Total bases
-  - The number of raw reads
-  - Trimmed reads
-  - Filtered reads
-  - Reads mapped to the host genome (human)
-  - Input reads for classifiers
-  - Unclassified reads
-  - Reads assigned to Homo sapiens, fungi, archaea, bacteria and viruses, respectively. 
+  - A table including:
+    - Total bases
+    - The number of raw reads
+    - Trimmed reads
+    - Filtered reads
+    - Reads mapped to the host genome (human)
+    - Input reads for classifiers
+    - Unclassified reads
+    - Reads assigned to Homo sapiens, fungi, archaea, bacteria and viruses, respectively.
+  - View/download multiQC report 
  
 - 2: visualisation of classification results
   - Individual Krona plots for each classifier.
