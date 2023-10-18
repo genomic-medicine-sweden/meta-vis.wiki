@@ -1,30 +1,39 @@
 # 2023-10-18 Follow-up wish-list
 
 ## Participants
-**Stockholm:**  
+**Stockholm:** Anders L, Lili, Tanja, Samuel  
 **Gothenburg:**   
-**Lund:**  
-**Uppsala:**  
+**Lund:** Jonas  
+**Uppsala:** Tomas C, Claes  
 **Linköping:**  
-**Örebro:**  
+**Örebro:** Mårten L  
 **Umeå:**
 
 ## Agenda
 1. Round of feedback from each nodes.
+    **Lund:** Initial list covers more or less what we want. Long-term goals might be hard to do. Export function which facilitates import to hospital LIMS would be great. Any structured data like JSON would be fine.  
+    **Uppsala:** Talked to micro group. In general happy. Would be good to export a pdf/html report. Metadata in terms of where sample is from would be good for report.  
+    **Örebro:** Initial list seems sufficient. Paula had the feedback that historic data to show if something has been seen before would be quite interesting.
+
 2. Establish developers group.
+    - Örebro not really any resources
+    - Uppsala, this isn't quite high enough prio to put resources on.
+    - Lund, don't really have the people skilled in these kind of analyses right now. Might be people coming in.
+    - Stockholm, will add in front-end devs when they return to work/ are hired (Q1 2024). Bioinformaticians quite interested and will try to join in dependant on time.
 3. Establish the work method for the dev-group. Meeting structure etc.
 4. Set up first work-meeting for architecture and design.
+    - Anders L will call to a work meeting, will sync with Isak. Jonas wants in!
 
 ## Project management
 - Coordination by developer-meetings (more often) and stake-holder alignments (less often)
 - Code contribution via code-review
 - Information and feedback from non developers via stake-holder meetings.
+- Dev group would benefit from a leader
 
 ## Expectation of developers
 1. Active contribution with code
 2. Have resources to spend time on project
 3. Be available for developer-meetings
- 
 
 # 2023-09-29 Upstart meeting
 
