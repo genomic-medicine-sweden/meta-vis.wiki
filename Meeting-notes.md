@@ -14,12 +14,14 @@
     **Lund:** Initial list covers more or less what we want. Long-term goals might be hard to do. Export function which facilitates import to hospital LIMS would be great. Any structured data like JSON would be fine.  
     **Uppsala:** Talked to micro group. In general happy. Would be good to export a pdf/html report. Metadata in terms of where sample is from would be good for report.  
     **Örebro:** Initial list seems sufficient. Paula had the feedback that historic data to show if something has been seen before would be quite interesting.
+    **Linköping:** Like the current Krona visualisation. If we could also visualise mapping against pathogens that would be good.
 
 2. Establish developers group.
     - Örebro not really any resources
     - Uppsala, this isn't quite high enough prio to put resources on.
     - Lund, don't really have the people skilled in these kind of analyses right now. Might be people coming in.
     - Stockholm, will add in front-end devs when they return to work/ are hired (Q1 2024). Bioinformaticians quite interested and will try to join in dependant on time.
+    - Linköping, don't really have any resources to devote to it. Not from the regional side.
 3. Establish the work method for the dev-group. Meeting structure etc.
 4. Set up first work-meeting for architecture and design.
     - Anders L will call to a work meeting, will sync with Isak. Jonas wants in!
