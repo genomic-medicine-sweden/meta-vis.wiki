@@ -13,7 +13,7 @@
 1. Round of feedback from each nodes.
     **Lund:** Initial list covers more or less what we want. Long-term goals might be hard to do. Export function which facilitates import to hospital LIMS would be great. Any structured data like JSON would be fine.  
     **Uppsala:** Talked to micro group. In general happy. Would be good to export a pdf/html report. Metadata in terms of where sample is from would be good for report.  
-    **Örebro:** Initial list seems sufficient. Paula had the feedback that historic data to show if something has been seen before would be quite interesting.
+    **Örebro:** Initial list seems sufficient. Paula had the feedback that historic data to show if something has been seen before would be quite interesting.  
     **Linköping:** Like the current Krona visualisation. If we could also visualise mapping against pathogens that would be good.
 
 2. Establish developers group.
