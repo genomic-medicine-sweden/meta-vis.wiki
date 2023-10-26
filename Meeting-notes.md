@@ -5,7 +5,7 @@
 **Gothenburg:**   
 **Lund:** Jonas  
 **Uppsala:** Tomas C, Claes  
-**Linköping:**  
+**Linköping:**  Jenny  
 **Örebro:** Mårten L  
 **Umeå:**
 
