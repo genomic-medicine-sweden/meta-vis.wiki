@@ -15,10 +15,13 @@ Anders L (Sthlm), Isak (GBG), Jonas (Lund)
 ### Ambition and deadlines
 
 ### Tech stack
+- Lessons learned from sc2reporter
 
 ### Design principles
+- Lessons learned from sc2reporter
 
 ### Dev meetings - Frequency and dates
+- SUGGESTION: Every 2 weeks @ tuesdays @ 15
 
 ---
 
