@@ -1,3 +1,27 @@
+# 2023-10-30 Dev meeting
+Participants
+Anders L (Sthlm), Isak (GBG), Jonas (Lund)
+
+## Agenda
+1. Dev resources going forward
+2. Ambition and deadlines
+3. Tech stack
+4. Design principles
+5. Dev meetings - Frequency and dates
+
+### Dev resources going forward
+- Stockholm & Gothenburg has 600k each for 2023 & 2024 - 0.3 FTE per year per site
+
+### Ambition and deadlines
+
+### Tech stack
+
+### Design principles
+
+### Dev meetings - Frequency and dates
+
+---
+
 # 2023-10-18 Follow-up wish-list
 
 ## Participants
