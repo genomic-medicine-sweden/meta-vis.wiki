@@ -10,18 +10,30 @@ Anders L (Sthlm), Isak (GBG), Jonas (Lund)
 5. Dev meetings - Frequency and dates
 
 ### Dev resources going forward
-- Stockholm & Gothenburg has 600k each for 2023 & 2024 - 0.3 FTE per year per site
+- Stockholm & Gothenburg has 600k each for 2023 & 2024 - 0.3 FTE per year per site.
+   - Frontend from Stockholm - Starting Feb 2024
+- Lund will most likely move some resources from sc2reporter to here.
 
 ### Ambition and deadlines
+- Deadline very dependent on techstack and ambition
 
 ### Tech stack
 - Lessons learned from sc2reporter
+- Backend in noSQL (mongo)
+- Frontend in webdesign language (React, Vue, etc...)
+- One should not dismiss Flask. More people with know-how
 
 ### Design principles
 - Lessons learned from sc2reporter
+- Think about backend schema
+- Endpoints for a split front/backend
 
 ### Dev meetings - Frequency and dates
-- SUGGESTION: Every 2 weeks @ tuesdays @ 15
+- SUGGESTION: Every week @ tuesdays @ 15
+
+### Follow-up
+- New meeting with a Taxprofiler dev to show what is available and where
+- Think about how this fits in a mongo schema
 
 ---
 
