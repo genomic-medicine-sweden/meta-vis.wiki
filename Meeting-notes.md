@@ -7,7 +7,7 @@ Anders L (Sthlm), Sofia (Sthlm), Isak (GBG), Jonas (Lund)
 2. Discussions on how to build a DB to collect
     - Raw output from classifiers so krona can be re-built
     - Don't have OTUs as separate documents 
-    - We can talk with the Taxprodiler dev gang about making a JSON file which pretty much have what we wants
+    - We can talk with the Taxprofiler dev gang about making a JSON file which pretty much have what we wants
 3. Next steps
     - Continue defining the DB schema via json files. Try to nail some sort of first idea, then we can move to building endpoints
 4. Next meeting
@@ -16,6 +16,7 @@ Anders L (Sthlm), Sofia (Sthlm), Isak (GBG), Jonas (Lund)
         - A MVP schema completed - Isak
         - Example dataset - Sofia/Anders
         - Dev environment - Anders
+        - Sync with Taxprofiler dev team - Sofia
 
 ### Notes
 - Having clinicians build collections of OTUs which should be flagged. For instance all E. coli should appear as red
