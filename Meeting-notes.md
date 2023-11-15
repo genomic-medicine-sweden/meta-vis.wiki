@@ -1,3 +1,13 @@
+# 2023-11-15
+Participants:  
+Anders L (Sthlm), Isak (GBG), Jonas (Lund)
+
+## Agenda
+1. Update from all devs
+2. nf-core dev alignment
+3. Taxprofiler add-on pipe: [meta-val](https://github.com/genomic-medicine-sweden/meta-val)
+4. Dev environment
+
 # 2023-11-02
 Participants:  
 Anders L (Sthlm), Sofia (Sthlm), Isak (GBG), Jonas (Lund)
