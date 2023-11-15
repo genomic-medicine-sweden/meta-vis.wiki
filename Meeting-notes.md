@@ -1,12 +1,21 @@
 # 2023-11-15
 Participants:  
-Anders L (Sthlm), Isak (GBG), Jonas (Lund)
+Anders L (Sthlm), Isak (GBG)
 
 ## Agenda
-1. Update from all devs
-2. nf-core dev alignment
-3. Taxprofiler add-on pipe: [meta-val](https://github.com/genomic-medicine-sweden/meta-val)
-4. Dev environment
+1. nf-core dev alignment
+2. Taxprofiler add-on pipe: [meta-val](https://github.com/genomic-medicine-sweden/meta-val)
+3. Dev environment
+    - Could perhaps host in future, but not so much for dev work.
+    - @pbiology will look into setting up a dev VM in Stockholm
+    - Ask Sofia again to send Isak example data
+4. Update from all devs
+Isak:
+- Talking to IT about setting up a dev env
+- WIll try to start trying populations to DB
+5. Other
+- Next meeting on 29/11 @ 15.00
+
 
 # 2023-11-02
 Participants:  
