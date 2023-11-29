@@ -1,3 +1,15 @@
+# 2023-11-29
+Participants:
+Isak (GBG)
+
+* MongoDB dev VM has been mounted through Azure at 51.12.241.19. Standard clients are compatible and changes can quickly be requested.
+* Viruspool from taxprofiler has been received. Trying alternate sharing due to some technical issues
+* Process to integrate more GBG members into development is still ongoing.
+* Process to populate schema with semi-realistic data is still ongoing.
+* Still haven't evaluated meta-val output
+* Suggesting next meeting 13/12 15.00
+
+
 # 2023-11-15
 Participants:  
 Anders L (Sthlm), Isak (GBG)
