@@ -1,3 +1,14 @@
+# 2024-03-08
+Participants:
+Lokesh (Lund)
+Jonas (Lund)
+Mo (Sthlm)
+
+- Lokesh looks into mapping [#18](../issues/18) and the interactive krona plots [#8](../issues/8)
+- Isak/GBG will still be the ones building the backend/API when they are back
+  - Anders will get back to Marcela if there are any options to Isak here, or if we just should just put the backend on hold until he is back
+- Moe can help with wireframing and UI mockups when we have some concrete ideas from Lokesh
+
 # 2023-11-29
 Participants:
 Isak (GBG)
@@ -177,8 +188,3 @@ Anders L (Sthlm), Isak (GBG), Jonas (Lund)
 - All nodes try to append/feedback to the feature wish list
 - Reconvene in a new meeting in a few weeks to share results
 
-# 2024-03-08
-- Lokesh looks into mapping [#18](../issues/18) and the interactive krona plots [#8](../issues/8)
-- Isak/GBG will still be the ones building the backend/API when they are back
-  - Anders will get back to Marcela if there are any options to Isak here, or if we just should just put the backend on hold until he is back
-- Moe can help with wireframing and UI mockups when we have some concrete ideas from Lokesh
