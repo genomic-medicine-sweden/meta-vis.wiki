@@ -1,3 +1,18 @@
+# 2024-03-22
+Participants:
+Lokesh (Lund)
+Jonas (Lund)
+Mo (Sthlm)
+
+* Lokesh looked into taxprofiler test run with results and understood that the pipeline actually generates krona plots for all the samples that go through the pipeline.
+  - Based on that, we were thinking of ideas how to bring the krona plots to the front end directly. 
+  - Also, we were thinking of highlighting the pathogens in the front end either directly on the krona plot
+  - or maybe even have a highlighted list on a separate widget.
+* Lokesh had a meeting with Lili in relation to `meta-val` and we were discussing and planning on how we could join forces!
+  - As the pipeline is already building on the `nf-core` backbone, we discussed how and where we can start writing modules for the pipeline
+  - We will have a follow up meeting on the 3rd of April to plan more in detail how we can tie-up the `taxprofiler` results to the `meta-val`
+
+
 # 2024-03-08
 Participants:
 Lokesh (Lund)
