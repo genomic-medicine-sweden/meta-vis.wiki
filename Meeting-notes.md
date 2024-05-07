@@ -1,5 +1,14 @@
 # 2024-03-22
 Participants:
+Anders L (Sthlm), Erik (Gbg), Isak (Gbg), Moe (Sthlm)
+
+* Status update from Erik
+* Road forward
+* GMS_16S as part of the project?
+
+
+# 2024-03-22
+Participants:
 Lokesh (Lund)
 Jonas (Lund)
 Mo (Sthlm)
