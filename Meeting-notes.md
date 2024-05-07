@@ -1,6 +1,6 @@
-# 2024-03-22
+# 2024-05-07
 Participants:
-Anders L (Sthlm), Erik (Gbg), Isak (Gbg), Moe (Sthlm)
+Anders L (Sthlm), Erik (Gbg), Isak (Gbg), Moe (Sthlm), Lokesh (Lund)
 
 * Status update from Erik
 * Road forward
