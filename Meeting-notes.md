@@ -1,10 +1,20 @@
 # 2024-05-07
 Participants:
-Anders L (Sthlm), Erik (Gbg), Isak (Gbg), Moe (Sthlm), Lokesh (Lund)
+Anders L (Sthlm), Erik (Gbg), Isak (Gbg), Moe (Sthlm), Lokesh (Lund), Jonas (Lund)
 
-* Status update from Erik
+* Status update from Erik (Backend)
+  * Started building a simple API for the DB and parsing of the data from taxprofiler
+
 * Road forward
+  * Erik could get some help in thinking about how to store OTU table info in a mongoDB document
+  * Would be good to have a few use cases. We make this a-sync in a wiki in this repo
+    * From research perspective
+    * From clinic perspective
+    * From a epidemiological perspective
+    * From use cases, think about a mock-up
+
 * GMS_16S as part of the project?
+  * Anders will invite Frans into these meetings
 
 
 # 2024-03-22
