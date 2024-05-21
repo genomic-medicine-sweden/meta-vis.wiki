@@ -1,3 +1,17 @@
+# 2024-05-21
+Participants:
+Anders L (Sthlm), Erik (Gbg), Isak (Gbg), Moe (Sthlm), Jonas (Lund), Frans (Örebro)
+
+* GMS_16S, Frans
+* Update backend dev, Erik
+  - Working on the documentation
+  - Getting a better understanding of the taxprofiler output
+* Other:
+  - Tracking of control samples and how the connect to samples. Jonas will add a user-story
+  - Erik/Isak could try to get a very basic endpoint up so we can start thinking about the front-end
+    - Endpoint built using FAST-API
+  - There is a VM with public access to use for this project in GBG
+
 # 2024-05-07
 Participants:
 Anders L (Sthlm), Erik (Gbg), Isak (Gbg), Moe (Sthlm), Lokesh (Lund), Jonas (Lund)
