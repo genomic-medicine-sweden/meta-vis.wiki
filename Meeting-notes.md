@@ -1,3 +1,13 @@
+# 2024-06-04
+Participants: Anders L (Sthlm), Erik (Gbg), Lokesh (Lund), Isak (Gbg),
+* Update backend dev, Erik
+  - Have created a simple API up and running. Built with FastAPI.
+  - Want to create a service for it on the mongoDB hosting server
+  - Will make it public facing.
+  - Have been working with some dummy data just for testing purposes.
+  - Need to set up some credentials for it for authentication.
+* Moe gone for 5 weeks on vacation
+
 # 2024-05-21
 Participants:
 Anders L (Sthlm), Erik (Gbg), Isak (Gbg), Moe (Sthlm), Jonas (Lund), Frans (Örebro)
