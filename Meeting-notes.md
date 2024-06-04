@@ -6,6 +6,10 @@ Participants: Anders L (Sthlm), Erik (Gbg), Lokesh (Lund), Isak (Gbg),
   - Will make it public facing.
   - Have been working with some dummy data just for testing purposes.
   - Need to set up some credentials for it for authentication.
+* We need to have some way of transforming the taxprofiler output into a format that can be loaded into the backend, and then do the loading.
+  * Anders L can talk to Sofia to see if taxprofiler (or meta-val) could be made into creating a aggregated output
+* IP range restrictions for DB access. 
+  * Perhaps we can use the tunnelblick VPN range in Sthlm. Anders L can check if there is a reasonable range to use.
 * Moe gone for 5 weeks on vacation
 
 # 2024-05-21
