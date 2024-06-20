@@ -1,3 +1,6 @@
+# 2024-06-20
+Cancelled due to scheduling issues.
+
 # 2024-06-04
 Participants: Anders L (Sthlm), Erik (Gbg), Lokesh (Lund), Isak (Gbg),
 * Update backend dev, Erik
