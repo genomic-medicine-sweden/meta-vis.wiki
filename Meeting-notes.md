@@ -1,3 +1,18 @@
+# 2024-08-20
+
+Present: IS, EB, JB, MD
+
+Latest updates of API https://github.com/genomic-medicine-sweden/meta-vis/tree/dev-dataparsing
+
+MD will setup React stack
+
+EB will standby to update API as needed
+
+IS will look into spec'ing front-end
+
+Stockholm still needs to provide a decision on IP/hosts to whitelist for mongoDB access. @pbiology
+
+
 # 2024-06-20
 Cancelled due to scheduling issues.
 
