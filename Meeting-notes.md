@@ -1,3 +1,19 @@
+# 2024-09-03
+Present: IS; MOD; EB
+
+MOD; Repository Meta-vis-ui. React n styling app base up. Still setting up fundamentals.
+-> Put in monorepo.
+
+
+AL on short pappaledighet. Means any coord w Taxprofiler team halts.
+MOD requests one endpoint per view for better SWGR support.
+Decided to keep view-count down (within reason).
+
+EB to generate relevant endpoints
+
+Meta-vis will have SWGR support.
+We will investigate using OAuth for Login support. Relatively few users. Possibility for KISS system.
+
 # 2024-08-20
 
 Present: IS, EB, JB, MD
