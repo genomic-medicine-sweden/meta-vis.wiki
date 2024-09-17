@@ -1,3 +1,10 @@
+# 2024-09-11
+Present: JB; MOD; EB
+* MOD: Basic react app; wireframe in Figma.
+* EB: On standby for now 
+
+
+
 # 2024-09-03
 Present: IS; MOD; EB
 
