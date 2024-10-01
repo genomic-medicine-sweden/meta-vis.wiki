@@ -1,3 +1,12 @@
+# 2024-10-01
+Present: MOD; IS; JB
+* Database is accessible
+GB:
+* Efterfrågas möte gällande API användning
+MOD:
+* QC view up already
+* Krona and Metadata in pipeline
+
 # 2024-09-11
 Present: JB; MOD; EB
 * MOD: Basic react app; wireframe in Figma.
