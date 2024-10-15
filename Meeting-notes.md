@@ -1,3 +1,13 @@
+# 2024-10-15
+Present: MOD; IS; JB
+
+* Dynamiskt skapa nya GET API calls efter frontend mock (se PR #27)
+- Get för alla "samples"
+- Get för keyad sampleID för QC-page
+* Moes IP greenlit
+* Authentication, Oauth VS brandvägg
+* Notis: det får inte förekomma processlogik i frontend; tsv använder oss av bulk GETs.
+
 # 2024-10-01
 Present: MOD; IS; JB
 * Database is accessible
