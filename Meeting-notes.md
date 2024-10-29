@@ -1,5 +1,12 @@
+# 2024-10-29
+Present: MOD; IS; EB
+
+* Pågående utv. QC endpoint. Moe blockad f. QC sida.
+- Kommer försöka fortsätta på andra sidor.
+* Pågående arbete göra mock data mer realistiskt.
+
 # 2024-10-15
-Present: MOD; IS; JB
+Present: MOD; IS; EB
 
 * Dynamiskt skapa nya GET API calls efter frontend mock (se PR #27)
 - Get för alla "samples"
@@ -9,7 +16,7 @@ Present: MOD; IS; JB
 * Notis: det får inte förekomma processlogik i frontend; tsv använder oss av bulk GETs.
 
 # 2024-10-01
-Present: MOD; IS; JB
+Present: MOD; IS; EB
 * Database is accessible
 GB:
 * Efterfrågas möte gällande API användning
