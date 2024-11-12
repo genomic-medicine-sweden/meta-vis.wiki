@@ -1,3 +1,11 @@
+# 2024-11-12
+Present: MOD; IS; EB
+- EB blocked on progress due to other projects
+- MOD Finished first view, added AXios connection. Should be able to add second view.
+  Will add additional views and look further in AXios config.
+- IS blocked from mock data, but has a general overview
+- IS/EB blocked throughout Nov. Can cause issues with EoY delivery.
+
 # 2024-10-29
 Present: MOD; IS; EB
 
