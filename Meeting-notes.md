@@ -1,3 +1,10 @@
+# 2024-11-19
+Present: MOD; JB; EB; AEL
+- MOD is blocked and needs to have an endpoint to start working with real life data
+- EB will focus on getting a endpoint with the QC date up and running as per https://github.com/genomic-medicine-sweden/meta-vis/issues/6
+- EB and IS have little time for this until end of November
+- AEL and MOD will try to create some wireframe mockups so it's easier to show what we want to have 
+
 # 2024-11-12
 Present: MOD; IS; EB
 - EB blocked on progress due to other projects
