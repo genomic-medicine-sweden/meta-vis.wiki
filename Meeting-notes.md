@@ -1,3 +1,15 @@
+# 2024-11-26
+Present; MOD; EB; VC; IS
+Listening in: LL
+
+- Short intro to everyone
+- QC view up but runs on locally generated data
+- VC will update mock data in the coming weeks
+- VC and LL will talk about mock data challenges
+- EB pressed for time this week, should be able to squeeze in stuff next week
+- MOE stuck on frontend. Needs to connect to backend. Will look into designing additional plots.
+- Suggestion to visualise "Krona Results" via Pavian instead, see https://training.galaxyproject.org/training-material/topics/microbiome/tutorials/taxonomic-profiling/tutorial.html#hands-on-inspect-samples-with-pavian
+
 # 2024-11-19
 Present: MOD; JB; EB; AEL
 - MOD is blocked and needs to have an endpoint to start working with real life data
