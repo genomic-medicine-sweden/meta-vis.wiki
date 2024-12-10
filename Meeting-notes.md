@@ -1,4 +1,13 @@
 # 2024-11-26
+Present; MOD; EB; JB 
+- MOD has been testing the new endpoint that EB has set up
+- In order to implement the frontend, some refinements are needed in the endpoint
+  - The data could be like the columns as specified in PR #27 figure
+- EB could look at a new endpoint for downloading data
+- Upcoming communication is done via Slack 
+- No meeting 24/12
+
+# 2024-11-26
 Present; MOD; EB; VC; IS
 Listening in: LL
 
