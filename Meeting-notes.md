@@ -1,4 +1,4 @@
-# 2024-11-26
+# 2024-12-10
 Present; MOD; EB; JB 
 - MOD has been testing the new endpoint that EB has set up
 - In order to implement the frontend, some refinements are needed in the endpoint
