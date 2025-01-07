@@ -1,3 +1,11 @@
+# 2025-01-07
+Present; MOD; EB; JB 
+- Short recap from last year
+  - Mockdata is on its way
+  - MOD has made a frontend for Kronaplots
+- We could use some general guidance from Anders L
+  - MOD will contact Anders L
+
 # 2024-12-10
 Present; MOD; EB; JB 
 - MOD has been testing the new endpoint that EB has set up
